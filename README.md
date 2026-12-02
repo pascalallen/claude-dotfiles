@@ -106,6 +106,7 @@ authoritative code shapes in `references/` files loaded on demand.
 | `new-php-service` | Creating a new PHP backend | DockerSymfony base + imposed `src/{Domain,Application,Infrastructure}` structure, invokable handlers, ULIDs, XML Doctrine mappings |
 | `claude-repo-setup` | A repo has no Claude Code setup, or it drifted | Copies settings, rules, the `verify` skill, CI and templates from the living reference repo and adapts them; writes `CLAUDE.md`, glossary, first ADR, `ROADMAP.md`, `REVIEW.md`, build log; turns prose rules into checks |
 | `agent-waves` | Building several checklist items in parallel with agents | The orchestrator's procedure: round folder, briefs, wave launch, review loop, a serial land queue (`scripts/landq.sh`, `scripts/land.sh`) with a post-merge gate, ledger and handoff |
+| `pr-review` | Reviewing someone else's PR | Gathers ticket, spec and repo rules; verifies the change as CI does, plus hand mutants; 500px screenshots of the proof (`scripts/shot.sh`) in `~/Desktop/pr-reviews/`; two read-only reviewers and a reproducer; posts short inline comments and a verdict in the owner's voice |
 | `new-react-app` | Adding a frontend | Production stack: Webpack 5, React 19, TanStack Query, Bootstrap + `react-form-components`, SCSS, base64-JSON runtime config |
 
 ## Canonical Reference Repos
